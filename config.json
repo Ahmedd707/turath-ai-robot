@@ -1,0 +1,16 @@
+{
+  "model_path": "model.tflite",
+  "labels_path": "labels.txt",
+  "database_path": "turath.db",
+  "audio_dir": "audio",
+  "language": "ar",
+  "confidence_threshold": 0.75,
+  "capture_interval_seconds": 1.0,
+  "window_size": 5,
+  "required_votes": 3,
+  "camera_width": 640,
+  "camera_height": 480,
+  "audio_backend": "aplay",
+  "audio_cooldown_seconds": 4.0,
+  "repeat_same_artifact_seconds": 20.0
+}
